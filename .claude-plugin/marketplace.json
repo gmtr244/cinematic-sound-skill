@@ -1,13 +1,13 @@
 {
   "name": "cinematic-sound-marketplace",
   "owner": {
-    "name": "404xnull"
+    "name": "gmtr244"
   },
   "plugins": [
     {
       "name": "cinematic-and-game-sound-design",
       "source": "./",
-      "description": "Generates multi-layered realistic human vocals, ambience, foley, and cinematic SFX instead of music for films and games with full source transparency."
+      "description": "Helps compose cinematic music and design layered vocals, ambience, foley, and sound effects for films and games, with honest reporting of available tools and methods."
     }
   ]
 }

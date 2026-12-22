@@ -1,19 +1,20 @@
-# 🎬 Cinematic & Game Sound Design Skill
+# Cinematic & Game Sound Design Skill
 
-An open-source AI agent skill that designs and generates **multi-layered, realistic soundscapes** (human vocals, ambience, foley, and cinematic SFX)—instead of generic background music—for film cinematics and video games, with **100% source and method transparency**.
+An open-source AI agent skill that helps design **cinematic music and layered soundscapes** (human vocals, ambience, foley, and SFX) for film and games. It can help plan a score in any compatible agent; rendering audio depends on the tools available in that environment. The skill does not bundle audio models or guarantee that it can render files.
 
 ---
 
 ## ✨ Key Features
 
-- **No Generic Music — Pure Soundscapes:** Focuses on realistic human voices (dialogue, breathing, whispers, effort grunts), environmental ambience, physical foley, and cinematic impacts/risers.
-- **4-Layer Audio Architecture:**
-  1. **Human Vocal Layer:** Natural delivery with pauses (`...`), cut-off breaths (`-`), and emotion tags (`[whisper]`, `[panting]`, `[trembling voice]`).
-  2. **Environmental Layer (Ambience):** Wind, rain, enclosed room tone, and mechanical drones.
-  3. **Physical Layer (Foley):** Surface-matched footsteps, armor/cloth friction, and door creaks.
-  4. **Cinematic Accent Layer (SFX):** Tension risers, sub-bass impacts, heartbeats, and metallic resonances.
-- **Genre & Tone Presets:** Tailored mixing and EQ guidelines for **Horror/Thriller**, **Epic Battle/Dark Fantasy**, **Sci-Fi/Cyberpunk**, and **Drama**.
-- **Mandatory Transparency Report:** Every output ends with a **"Where & How Was This Made?"** breakdown detailing the exact tools, models, audio parameters, and commands used.
+- **Music and Sound Design:** Covers original score concepts as well as human voices (dialogue, breathing, whispers, effort grunts), environmental ambience, physical foley, and cinematic impacts/risers.
+- **5-Layer Audio Architecture:**
+  1. **Music Layer:** Theme, harmony, rhythm, instrumentation, and transitions matched to the scene and picture.
+  2. **Human Vocal Layer:** Natural delivery with pauses (`...`), cut-off breaths (`-`), and emotion tags (`[whisper]`, `[panting]`, `[trembling voice]`).
+  3. **Environmental Layer (Ambience):** Wind, rain, enclosed room tone, and mechanical drones.
+  4. **Physical Layer (Foley):** Surface-matched footsteps, armor/cloth friction, and door creaks.
+  5. **Cinematic Accent Layer (SFX):** Tension risers, sub-bass impacts, heartbeats, and metallic resonances.
+- **Genre-Agnostic:** Adapts the score and sound design to any game or film genre, including hybrids and user-defined styles. The reference guide's genre examples are starting points, not limits.
+- **Honest Production Notes:** Outputs distinguish tools and commands actually used from suggestions, and identify unavailable or unverified details instead of inventing them.
 
 ---
 
@@ -42,10 +43,14 @@ Inside Claude Code, run:
 Clone the repository and copy the skill folder into your local skills directory:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/gmtr244/cinematic-sound-skill.git
 mkdir -p ~/.claude/skills
 cp -r cinematic-sound-skill/skills/cinematic-and-game-sound-design ~/.claude/skills/
 ```
+
+### Audio generation requirements
+
+The skill contains guidance, not bundled music/audio models or a rendering program. To create audio files, the agent needs access to a compatible music or sound-generation tool and, for mixing, FFmpeg or an equivalent audio tool. Some models require substantial downloads, hardware, or separate licenses. If those tools are unavailable, the agent should provide a score/cue plan and only code it can reasonably make runnable; it must not claim to have generated audio.
 
 ---
 
@@ -53,7 +58,7 @@ cp -r cinematic-sound-skill/skills/cinematic-and-game-sound-design ~/.claude/ski
 
 Once installed, invoke the skill in your AI agent prompt:
 
-> *"Use the `cinematic-and-game-sound-design` skill: Create a 15-second opening cinematic soundscape for a dark fantasy game—a heavily wounded knight panting in the rain, distant thunder, armor clinking, ending with a deep cinematic sub-impact."*
+> *"Use the `cinematic-and-game-sound-design` skill: Design a 15-second dark-fantasy game intro with a tense low-string motif, wounded-knight breathing, rain, armor foley, and a final sub-impact. Give me a cue sheet and render audio only if your tools support it."*
 
 ---
 
@@ -75,4 +80,4 @@ cinematic-sound-skill/
 
 ## 📜 License
 
-This project is licensed under the **MIT License** — free to use, modify, and distribute for personal and commercial game/film projects.
+This project is licensed under the **MIT License**. See [LICENSE](LICENSE).
